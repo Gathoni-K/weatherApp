@@ -1,0 +1,77 @@
+.weather{
+    place-self: center;
+    /*
+    The above line is used to center our div,
+    it works because we used the 'display: gird' in our parent div component.
+    */
+    padding: 40px;
+    border-radius: 10px;
+    background-image: linear-gradient(45deg, #2f4680, #500ae4);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.searchBar{
+    display: flex;
+    align-items: center;
+    /* This allows our input field and the serach icon to be aligned horizontaly */
+    gap: 12px;
+}
+.searchBar input{
+    height: 50px;
+    border: none;
+    outline: none;
+    border-radius: 40px;
+    padding-left: 25px;
+    color: #626262;
+    background: #ebfffc;
+    font-size: 18px;
+}
+/* this input field is the bomb, looks really modern */
+.searchBar img{
+    width: 50px;
+    padding: 15px;
+    border-radius: 50%;
+    background: #ebfffc;
+    cursor: pointer;
+}
+/* I am loving this UI. */
+.weatherIcon{
+    width: 200px;
+    margin: 30px 0;
+    /* gives us a padding of 30 at the top and bottom and none one the left or right side */
+}
+.temp{
+    color: white;
+    font-size: 60px;
+    lne-height: 1;
+}
+.location{
+    color: white;
+    font-size: 40px;
+}
+.weatherData{
+    width: 100%;
+    margin-top: 40px;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+}
+.weatherData .col{
+    display: flex;
+    /* allows our icons and text to be aligned side by side */
+    align-items: flex-start;
+    gap: 12px;
+    font-size: 22px;
+}
+.weatherData .col span{
+    display: block;
+    font-size: 16px;
+}
+.weatherData .col img{
+    width: 30px;
+    height: auto;
+    margin-top: 10px;
+    background-color: white;
+    border-radius: 8px;
+}
